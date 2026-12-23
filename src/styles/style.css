@@ -2058,12 +2058,13 @@ body {
 
   .honeycomb-stage {
     aspect-ratio: auto;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    justify-items: center;
     align-items: center;
-    gap: 10px;
-    padding: 10px 4px 6px;
+    gap: 10px 8px;
+    padding: 10px 0 6px;
+    max-width: 360px;
   }
 
   .honeycomb-orbit-svg {
@@ -2075,10 +2076,10 @@ body {
     left: auto;
     top: auto;
     transform: none;
-    flex: 0 0 auto;
+    grid-column: 1 / -1;
     width: 96px;
     height: 106px;
-    margin: 0 calc(50% - 48px) 10px;
+    margin: 0 auto 10px;
   }
 
   .hex-center-shape {
@@ -2102,9 +2103,10 @@ body {
     left: auto;
     top: auto;
     transform: none;
-    width: 60px;
-    height: 66px;
-    flex: 0 0 auto;
+    width: 100%;
+    max-width: 62px;
+    height: auto;
+    aspect-ratio: 1 / 1.1;
   }
 
   .hex-node-shape {
