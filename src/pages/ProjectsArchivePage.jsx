@@ -4,7 +4,6 @@ import { Icon } from '../utils/icons';
 import { usePortfolio } from '../context/PortfolioContext';
 import { ScrollProgressBar } from '../components/ScrollProgressBar';
 import { ProjectCard } from '../components/ProjectCard';
-import { ThemeToggle } from '../components/ThemeToggle';
 
 export default function ProjectsArchivePage() {
   const { data, openCaseStudy } = usePortfolio();
@@ -96,7 +95,6 @@ export default function ProjectsArchivePage() {
             </div>
 
             <div className="archive-nav-actions">
-              <ThemeToggle />
               <Link to="/" state={{ scrollTo: 'contact' }} className="btn-glass-pill" style={{ padding: '8px 16px', fontSize: 13 }}>
                 Hire Me ↗
               </Link>

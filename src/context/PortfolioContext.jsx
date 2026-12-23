@@ -11,21 +11,10 @@ import {
 import { INITIAL_PORTFOLIO_DATA as BASE_DATA } from '../data/portfolioData';
 
 const PortfolioContext = createContext(null);
-const THEME_STORAGE_KEY = 'NP_THEME_V1';
-
-function getInitialTheme() {
-  try {
-    const saved = localStorage.getItem(THEME_STORAGE_KEY);
-    return saved === 'blue' ? 'blue' : 'midnight';
-  } catch (_) {
-    return 'midnight';
-  }
-}
 
 export function PortfolioProvider({ children }) {
   const [data, setData] = useState(() => getInitialPortfolioState());
   const [cmsConfig, setCmsConfig] = useState(() => getEffectiveCmsConfig());
-  const [theme, setTheme] = useState(() => getInitialTheme());
   const [caseStudyId, setCaseStudyId] = useState(null);
   const [cvOpen, setCvOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
@@ -88,24 +77,6 @@ export function PortfolioProvider({ children }) {
     return () => { active = false; };
   }, [cmsConfig]);
 
-  // Persist & apply 2-theme switcher ('midnight' | 'blue')
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    try {
-      localStorage.setItem(THEME_STORAGE_KEY, theme);
-    } catch (_) {
-      // Ignore storage errors
-    }
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) {
-      metaTheme.setAttribute('content', theme === 'blue' ? '#093E78' : '#12063B');
-    }
-  }, [theme]);
-
-  const toggleTheme = useCallback(() => {
-    setTheme((prev) => (prev === 'midnight' ? 'blue' : 'midnight'));
-  }, []);
-
   // Lock body scroll smoothly whenever any modal is open
   const anyModalOpen = Boolean(caseStudyId || cvOpen || cmdOpen || skillModalState);
   useEffect(() => {
@@ -151,9 +122,6 @@ export function PortfolioProvider({ children }) {
   const value = useMemo(() => ({
     data,
     cmsConfig,
-    theme,
-    setTheme,
-    toggleTheme,
     savePortfolioData,
     updateCmsConfig,
     resetPortfolioData,
@@ -176,7 +144,7 @@ export function PortfolioProvider({ children }) {
     showToast,
     copyToClipboard
   }), [
-    data, cmsConfig, theme, toggleTheme, savePortfolioData, updateCmsConfig, resetPortfolioData,
+    data, cmsConfig, savePortfolioData, updateCmsConfig, resetPortfolioData,
     caseStudyId, openCaseStudy, closeCaseStudy, cvOpen, openCv, closeCv,
     cmdOpen, openCmd, closeCmd, skillModalState, openSkillModal, closeSkillModal,
     closeAllModals, contactDraftMessage, toast, showToast, copyToClipboard

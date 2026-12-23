@@ -4,7 +4,7 @@ import { Icon } from '../utils/icons';
 import { usePortfolio } from '../context/PortfolioContext';
 
 export const CommandPaletteModal = memo(function CommandPaletteModal() {
-  const { data, theme, toggleTheme, cmdOpen, closeCmd, openCv, openCaseStudy, copyToClipboard } = usePortfolio();
+  const { data, cmdOpen, closeCmd, openCv, openCaseStudy, copyToClipboard } = usePortfolio();
   const [query, setQuery] = useState('');
   const inputRef = useRef(null);
   const navigate = useNavigate();
@@ -36,12 +36,6 @@ export const CommandPaletteModal = memo(function CommandPaletteModal() {
       { group: 'Sections', label: 'Services I Offer', hint: '#services', run: () => jumpSection('services') },
       { group: 'Sections', label: 'Contact Console', hint: '#contact', run: () => jumpSection('contact') },
       { group: 'Actions', label: 'View & Print CV / Resume', hint: 'Modal', run: openCv },
-      {
-        group: 'Actions',
-        label: `Switch Theme to ${theme === 'midnight' ? 'Dark Blue' : 'Midnight Rain'}`,
-        hint: 'Theme',
-        run: toggleTheme
-      },
       { group: 'Actions', label: `Open All ${projects.length} Projects Archive`, hint: '/projects', run: () => navigate('/projects') },
       {
         group: 'Actions',
@@ -62,7 +56,7 @@ export const CommandPaletteModal = memo(function CommandPaletteModal() {
         run: () => openCaseStudy(proj.id)
       }))
     ];
-  }, [data, theme, toggleTheme, location.pathname, navigate, openCv, openCaseStudy, copyToClipboard]);
+  }, [data, location.pathname, navigate, openCv, openCaseStudy, copyToClipboard]);
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim();

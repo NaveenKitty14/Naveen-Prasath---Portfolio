@@ -4,14 +4,7 @@
 
 .admin-body {
   min-height: 100vh;
-  background: linear-gradient(135deg, #12063B 0%, #093E78 48%, #09555C 100%);
-  background-attachment: fixed;
-}
-
-[data-theme="blue"] body.admin-body {
-  background:
-    radial-gradient(circle at 14% 8%, rgba(255, 255, 255, 0.16) 0%, rgba(9, 62, 120, 0.68) 30%, transparent 58%),
-    linear-gradient(145deg, #093E78 0%, #0B192C 55%, #0B0B0C 100%);
+  background: linear-gradient(135deg, #12063B 0%, #09555C 100%);
   background-attachment: fixed;
   color: var(--text-primary);
   font-family: var(--font-main);
