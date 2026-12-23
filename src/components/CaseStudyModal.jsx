@@ -113,18 +113,6 @@ export const CaseStudyModal = memo(function CaseStudyModal() {
                     <span className="btn-icon"><Icon name="arrowUpRight" /></span>
                   </a>
                 )}
-                {project.driveUrl && (
-                  <a
-                    href={project.driveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-drive-pill"
-                  >
-                    <span className="btn-icon"><Icon name="folder" /></span>
-                    <span>Design Files (Drive)</span>
-                    <span className="btn-icon"><Icon name="arrowUpRight" /></span>
-                  </a>
-                )}
                 <a
                   href="#contact"
                   className="btn-glass-pill case-inquire-btn"

@@ -163,21 +163,10 @@ export default function ProjectsArchivePage() {
                 </div>
               </div>
 
-              <div className="archive-counter-bar" style={{ gap: 14, flexWrap: 'wrap' }}>
+              <div className="archive-counter-bar">
                 <span>
                   Showing <strong id="matchCount">{filtered.length}</strong> of {projects.length} projects
                 </span>
-                {p.designDriveUrl && (
-                  <a
-                    href={p.designDriveUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-drive-pill btn-drive-compact"
-                  >
-                    <span className="btn-icon"><Icon name="folder" /></span>
-                    <span>All Design Files (Drive) ↗</span>
-                  </a>
-                )}
               </div>
             </div>
           </div>
