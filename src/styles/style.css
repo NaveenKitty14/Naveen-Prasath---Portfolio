@@ -2859,6 +2859,7 @@ body {
 .projects-expand-wrapper {
   display: flex;
   justify-content: center;
+  align-items: center;
   margin-top: 32px;
 }
 
@@ -3066,6 +3067,9 @@ body {
 }
 
 .archive-counter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-size: 13px;
   color: var(--text-muted);
 }

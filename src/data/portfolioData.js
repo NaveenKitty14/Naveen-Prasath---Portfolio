@@ -80,7 +80,8 @@ export const INITIAL_PORTFOLIO_DATA = {
         "value": "7.8",
         "sub": "B.Tech Anna University CGPA"
       }
-    ]
+    ],
+    "designDriveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link"
   },
   "about": {
     "heading": "Bridging Creative Design with Robust Technology",
@@ -404,7 +405,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": true,
       "coverImage": "/assets/designs/krc-housing.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Brand visuals, property launch collateral, and multi-channel social media campaigns for KRC Housing & Infrastructure.",
       "highlights": [
@@ -429,7 +430,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": true,
       "coverImage": "/assets/designs/hii-medias.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Creative direction, high-retention campaign visuals, and multi-brand motion graphics produced as Junior Creative Manager.",
       "highlights": [
@@ -479,7 +480,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": false,
       "coverImage": "",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Apparel branding, seasonal lookbook creatives, packaging visuals, and digital campaign direction for VP CLOTHING.",
       "highlights": [
@@ -517,7 +518,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "githubUrl": "https://github.com/Naveenkitty14",
       "featured": false,
       "coverImage": "/assets/designs/root-and-rise.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "period": "May – Oct 2026"
     },
     {
@@ -529,7 +530,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": false,
       "coverImage": "/assets/designs/voxlore.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Visual identity, editorial layout language, and digital content templates for the VOXLORE digital publishing brand.",
       "highlights": [
@@ -554,7 +555,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": false,
       "coverImage": "",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "End-to-end eBook cover design, interior layout formatting, and publishing assets prepared for Amazon Kindle Direct Publishing.",
       "highlights": [
@@ -634,10 +635,10 @@ export const INITIAL_PORTFOLIO_DATA = {
         "HTML5",
         "CSS3"
       ],
-      "githubUrl": "https://github.com/Naveenkitty14",
+      "githubUrl": "https://github.com/NaveenKitty14/Word-Pix",
       "featured": false,
       "coverImage": "/assets/designs/word-pix.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "period": "Dec 2025"
     },
     {
@@ -660,7 +661,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "githubUrl": "https://github.com/Naveenkitty14",
       "featured": false,
       "coverImage": "/assets/designs/siva-deepam.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "period": "May – Jun 2026"
     },
     {
@@ -720,7 +721,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": false,
       "coverImage": "",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Original brand naming, trademark-ready wordmark creation, and foundational visual identity documentation for Craftiva.",
       "highlights": [
@@ -745,7 +746,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "type": "design",
       "featured": false,
       "coverImage": "/assets/designs/bhogan-mediasoft.jpg",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/drive/folders/176L7id8oENcaKT60xdr4dX8JtgzkZZR4?usp=drive_link",
       "githubUrl": "",
       "description": "Web UI designs, client marketing creatives, and responsive digital assets delivered across internship and Graphic Web Designer roles.",
       "highlights": [
@@ -779,7 +780,7 @@ export const INITIAL_PORTFOLIO_DATA = {
         "Firebase",
         "JavaScript"
       ],
-      "githubUrl": "https://github.com/Naveenkitty14",
+      "githubUrl": "https://github.com/NaveenKitty14/Naveen-Prasath---Portfolio",
       "featured": false,
       "coverImage": "/assets/designs/mymind-portfolio.jpg",
       "driveUrl": "",
@@ -803,7 +804,7 @@ export const INITIAL_PORTFOLIO_DATA = {
         "Scapy",
         "Tkinter"
       ],
-      "githubUrl": "https://github.com/Naveenkitty14",
+      "githubUrl": "https://github.com/NaveenKitty14/NIDS-using-Transformer",
       "featured": false,
       "coverImage": "/assets/designs/nids.jpg",
       "driveUrl": "",

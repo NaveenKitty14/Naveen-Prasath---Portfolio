@@ -8,6 +8,7 @@ export const ProjectsSection = memo(function ProjectsSection() {
   const { data, openCaseStudy } = usePortfolio();
   const projects = data.projects || [];
   const featured = projects.slice(0, 3);
+  const designDriveUrl = data.personal?.designDriveUrl;
 
   return (
     <section id="projects" className="content-section">
@@ -29,12 +30,25 @@ export const ProjectsSection = memo(function ProjectsSection() {
           ))}
         </div>
 
-        <div className="projects-expand-wrapper">
+        <div className="projects-expand-wrapper" style={{ gap: 12, flexWrap: 'wrap' }}>
           <Link to="/projects" className="btn-expand-projects" id="openProjectsPageBtn">
             <span className="expand-icon"><Icon name="spark" /></span>
             <span className="expand-text">View All {projects.length} Projects</span>
             <span className="expand-arrow">↗</span>
           </Link>
+          {designDriveUrl && (
+            <a
+              href={designDriveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-drive-pill"
+              style={{ padding: '12px 22px', fontSize: 13.5 }}
+            >
+              <span className="btn-icon"><Icon name="folder" /></span>
+              <span>Design Files (Drive)</span>
+              <span className="btn-icon"><Icon name="arrowUpRight" /></span>
+            </a>
+          )}
         </div>
       </div>
     </section>

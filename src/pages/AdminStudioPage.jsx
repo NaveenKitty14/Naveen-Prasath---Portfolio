@@ -1044,6 +1044,7 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
                   {renderInput('LinkedIn URL', 'personal.linkedin')}
                 </div>
                 {renderInput('GitHub URL', 'personal.github')}
+                {renderInput('Design Files Google Drive URL', 'personal.designDriveUrl', { placeholder: 'https://drive.google.com/drive/folders/...' })}
               </div>
 
               <div className="admin-section-card">
