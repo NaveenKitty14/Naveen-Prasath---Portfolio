@@ -1,6 +1,6 @@
 # Naveen Prasath — Portfolio & Projects Archive (React 18 + Vite)
 
-A modern, high-performance React 18 + Vite portfolio application preserving the `#0B0B0C` Midnight Black / `#093E78` Blue / `#B8FF2C` Lime Green design system, code-split routes, interactive case study modals, and a built-in Split Admin Studio.
+A modern, high-performance React 18 + Vite portfolio application preserving the `#0B0B0C` Midnight Black / `#093E78` Blue / `#C7F52E` Lime Green design system, code-split routes, interactive case study modals, and a built-in Split Admin Studio.
 
 ## Directory Structure
 

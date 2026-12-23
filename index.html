@@ -14,8 +14,8 @@
     content="Naveen Prasath, Creative Designer, Graphic Designer, UI/UX Designer, Web Developer, Brand Identity, Coimbatore">
   <meta name="author" content="Naveen Prasath">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#050507">
-  <style>html,body{background-color:#050507;background-image:linear-gradient(135deg,#12063B 0%,#050507 50%,#09555C 100%);background-attachment:fixed;color:#F8FAFC;margin:0;min-height:100vh;}</style>
+  <meta name="theme-color" content="#0B0B0C">
+  <style>html,body{background-color:#0B0B0C;color:#F8FAFC;margin:0;}</style>
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
@@ -80,7 +80,7 @@
             return s.replace(/~and~/g, '&');
           });
         var pathParam = decoded[0].slice(2);
-        try { pathParam = decodeURIComponent(pathParam); } catch (_) {}
+        try { pathParam = decodeURIComponent(pathParam); } catch (_) { }
         var queryParam = decoded[1] && decoded[1].slice(0, 2) === 'q=' ? '?' + decoded[1].slice(2) : '';
         var base = '%BASE_URL%'.replace(/\/+$/, '');
         var normalized = pathParam.startsWith('/') ? pathParam : '/' + pathParam;

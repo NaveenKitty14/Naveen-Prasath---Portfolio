@@ -128,7 +128,7 @@ export const SkillsSection = memo(function SkillsSection() {
             <svg className="honeycomb-orbit-svg" viewBox="0 0 600 540" fill="none" aria-hidden="true">
               <polygon
                 points="300,29.7 519.3,149.9 519.3,390.2 300,510.3 80.7,390.2 80.7,149.9"
-                stroke="rgba(184, 255, 44, 0.28)"
+                stroke="rgba(199, 245, 46, 0.28)"
                 strokeWidth="1.35"
               />
               <polygon
@@ -136,12 +136,12 @@ export const SkillsSection = memo(function SkillsSection() {
                 stroke="rgba(59, 130, 246, 0.42)"
                 strokeWidth="1.35"
               />
-              <line x1="300" y1="29.7" x2="300" y2="121.0" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
-              <line x1="519.3" y1="149.9" x2="432.5" y2="195.5" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
-              <line x1="519.3" y1="390.2" x2="432.5" y2="344.5" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
-              <line x1="300" y1="510.3" x2="300" y2="419.0" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
-              <line x1="80.7" y1="390.2" x2="167.5" y2="344.5" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
-              <line x1="80.7" y1="149.9" x2="167.5" y2="195.5" stroke="rgba(184, 255, 44, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="300" y1="29.7" x2="300" y2="121.0" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="519.3" y1="149.9" x2="432.5" y2="195.5" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="519.3" y1="390.2" x2="432.5" y2="344.5" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="300" y1="510.3" x2="300" y2="419.0" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="80.7" y1="390.2" x2="167.5" y2="344.5" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
+              <line x1="80.7" y1="149.9" x2="167.5" y2="195.5" stroke="rgba(199, 245, 46, 0.16)" strokeWidth="1" strokeDasharray="4 4" />
             </svg>
 
             <div className="constellation-center-hub hex-center-wrap" title={`${p.name} • Creative Ecosystem`}>
