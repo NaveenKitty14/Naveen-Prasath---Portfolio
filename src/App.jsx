@@ -52,7 +52,7 @@ function AppModalsAndShortcuts() {
 
 function PageFallback() {
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #12063B 0%, #09555C 100%)', color: '#E2E8F0', fontSize: 14 }}>
+    <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, #12063B 0%, #050507 50%, #09555C 100%)', color: '#E2E8F0', fontSize: 14 }}>
       Loading...
     </div>
   );
