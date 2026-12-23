@@ -1,6 +1,7 @@
 import React, { memo, useEffect, useRef, useState, useCallback } from 'react';
 import { Icon } from '../utils/icons';
 import { usePortfolio } from '../context/PortfolioContext';
+import { ThemeToggle } from './ThemeToggle';
 
 const NAV_ITEMS = [
   { href: '#home', target: 'home', icon: 'home', label: 'Home' },
@@ -118,6 +119,7 @@ export const Navbar = memo(function Navbar() {
         </nav>
 
         <div className="nav-action-group">
+          <ThemeToggle />
           <button type="button" className="talk-pill-btn" id="openCvModalBtn" onClick={openCv}>
             <span>Download CV</span>
             <span className="talk-download-icon"><Icon name="downloadArrow" /></span>

@@ -6,11 +6,16 @@
 /* Typography: Online CDN Butler (Headings via cdnfonts) + Poppins & Dancing Script (via Google Fonts) */
 
 :root {
-  /* Core Midnight Rain (#12063B → #09555C), Blue & Lime Green Color Palette */
+  /* Core 2-Theme Palette: Midnight Rain (#12063B → #093E78 → #09555C) & Dark Blue (#093E78 → #0B0B0C) */
   --bg-page: #12063B;
   --bg-canvas: #0E1015;
   --bg-beige: #121722;
   --bg-gradient-beige: #093E78;
+  --theme-body-bg: linear-gradient(135deg, #12063B 0%, #093E78 48%, #09555C 100%);
+  --theme-ambient-bg: linear-gradient(135deg, #12063B 0%, #093E78 48%, #09555C 100%);
+  --theme-mesh-1: radial-gradient(circle, rgba(9, 85, 92, 0.65), transparent 70%);
+  --theme-mesh-2: radial-gradient(circle, rgba(18, 6, 59, 0.72), transparent 70%);
+  --theme-mesh-3: radial-gradient(circle, rgba(9, 62, 120, 0.52), rgba(255, 255, 255, 0.08) 54%, transparent 72%);
   --bg-card: #12151C;
   --bg-card-hover: #181D27;
   --bg-pill: #141923;
@@ -58,6 +63,18 @@
   --transition-slow: 0.45s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
+/* Theme 2: Classic Dark Blue (#093E78 + soft white sheen + #0B0B0C black) */
+[data-theme="blue"] {
+  --bg-page: #093E78;
+  --theme-body-bg: linear-gradient(145deg, #093E78 0%, #104B8C 26%, #0B192C 60%, #0B0B0C 100%);
+  --theme-ambient-bg:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.22) 0%, rgba(9, 62, 120, 0.72) 28%, transparent 58%),
+    linear-gradient(145deg, #093E78 0%, #104B8C 24%, #0B192C 58%, #0B0B0C 100%);
+  --theme-mesh-1: radial-gradient(circle, rgba(9, 62, 120, 0.72), transparent 70%);
+  --theme-mesh-2: radial-gradient(circle, rgba(255, 255, 255, 0.16), transparent 70%);
+  --theme-mesh-3: radial-gradient(circle, rgba(255, 255, 255, 0.12), rgba(9, 62, 120, 0.35) 52%, transparent 72%);
+}
+
 /* --- Base & Reset --- */
 *,
 *::before,
@@ -78,8 +95,8 @@ html {
 body {
   font-family: var(--font-main);
   font-size: 14.5px;
-  background-color: #12063B;
-  background-image: linear-gradient(135deg, #12063B 0%, #09555C 100%);
+  background-color: var(--bg-page);
+  background-image: var(--theme-body-bg);
   background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.6;
@@ -136,27 +153,28 @@ body {
   transition: transform 0.08s linear;
 }
 
-/* --- Midnight Rain Ambient Background (#12063B → #09555C) --- */
+/* --- Theme-Aware Ambient Background (Midnight Rain / Dark Blue) --- */
 .bg-ambient {
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
-  background: linear-gradient(135deg, #12063B 0%, #09555C 100%);
+  background: var(--theme-ambient-bg);
+  transition: background 0.35s ease;
 }
 
 .ambient-glow-mesh {
   position: absolute;
   border-radius: 50%;
   filter: blur(110px);
-  opacity: 0.65;
+  opacity: 0.68;
 }
 
 .mesh-1 {
   width: 680px;
   height: 680px;
-  background: radial-gradient(circle, rgba(9, 85, 92, 0.65), transparent 70%);
+  background: var(--theme-mesh-1);
   top: -160px;
   right: -120px;
 }
@@ -164,7 +182,7 @@ body {
 .mesh-2 {
   width: 560px;
   height: 560px;
-  background: radial-gradient(circle, rgba(18, 6, 59, 0.72), transparent 70%);
+  background: var(--theme-mesh-2);
   bottom: -140px;
   left: -120px;
 }
@@ -172,7 +190,7 @@ body {
 .mesh-3 {
   width: 480px;
   height: 480px;
-  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), rgba(9, 85, 92, 0.28) 52%, transparent 72%);
+  background: var(--theme-mesh-3);
   top: 40%;
   left: 36%;
 }
@@ -397,6 +415,69 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
+}
+
+/* --- 2-Theme Switcher Pill --- */
+.theme-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 13px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(14, 18, 28, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--text-primary);
+  font-family: var(--font-main);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.theme-toggle-btn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(184, 255, 44, 0.55);
+  background: rgba(18, 24, 38, 0.9);
+}
+
+.theme-toggle-btn:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 2px;
+}
+
+.theme-toggle-btn.is-compact {
+  padding: 8px;
+}
+
+.theme-toggle-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 8px rgba(9, 62, 120, 0.45);
+}
+
+.theme-toggle-swatch.swatch-midnight {
+  background: linear-gradient(135deg, #12063B 0%, #093E78 50%, #09555C 100%);
+}
+
+.theme-toggle-swatch.swatch-blue {
+  background: linear-gradient(135deg, #093E78 0%, #E2E8F0 46%, #0B0B0C 100%);
+}
+
+@media (max-width: 640px) {
+  .theme-toggle-btn {
+    padding: 8px;
+  }
+
+  .theme-toggle-label {
+    display: none;
+  }
 }
 
 .talk-pill-btn {
