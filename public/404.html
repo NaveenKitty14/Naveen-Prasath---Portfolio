@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Naveen Prasath — Portfolio</title>
+  <meta name="theme-color" content="#0B0B0C">
+  <script>
+    // Single-Page App redirect for GitHub Pages (preserves path, query & hash).
+    // Set pathSegmentsToKeep = 1 for project sites (https://<user>.github.io/<repo>/).
+    // The GitHub Actions workflow sets this automatically from the Pages base path.
+    (function (l) {
+      var pathSegmentsToKeep = 0;
+      var segments = l.pathname.split('/');
+      var basePrefix = segments.slice(0, 1 + pathSegmentsToKeep).join('/');
+      var routePath = '/' + segments.slice(1 + pathSegmentsToKeep).join('/');
+      var target =
+        l.protocol +
+        '//' +
+        l.hostname +
+        (l.port ? ':' + l.port : '') +
+        basePrefix +
+        '/?p=' +
+        encodeURIComponent(routePath || '/') +
+        (l.search ? '&q=' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+        l.hash;
+      l.replace(target);
+    })(window.location);
+  </script>
+</head>
+<body style="background:#0B0B0C;color:#F8FAFC;font-family:system-ui,sans-serif;">
+  <noscript>Redirecting to Naveen Prasath's Portfolio...</noscript>
+</body>
+</html>

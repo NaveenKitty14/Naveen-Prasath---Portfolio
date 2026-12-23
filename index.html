@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Naveen Prasath — Creative Designer &amp; Developer</title>
+
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="Naveen Prasath — Creative Designer &amp; Developer">
+  <meta name="description"
+    content="Naveen Prasath is a Creative Designer and Developer based in Coimbatore, India. Specializing in brand identity, UI/UX, video editing, web development, and applied AI.">
+  <meta name="keywords"
+    content="Naveen Prasath, Creative Designer, Graphic Designer, UI/UX Designer, Web Developer, Brand Identity, Coimbatore">
+  <meta name="author" content="Naveen Prasath">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0B0B0C">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Naveen Prasath — Creative Designer &amp; Developer">
+  <meta property="og:description"
+    content="Naveen Prasath is a Creative Designer and Developer based in Coimbatore, India. Specializing in brand identity, UI/UX, video editing, web development, and applied AI.">
+  <meta property="og:image" content="%BASE_URL%assets/me.jpg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Naveen Prasath — Creative Designer &amp; Developer">
+  <meta name="twitter:description"
+    content="Naveen Prasath is a Creative Designer and Developer based in Coimbatore, India. Specializing in brand identity, UI/UX, video editing, web development, and applied AI.">
+  <meta name="twitter:image" content="%BASE_URL%assets/me.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="%BASE_URL%assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Typography System: Online CDN Butler (Headings) & Poppins (Body/UI) + Dancing Script -->
+  <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.cdnfonts.com/css/butler" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Naveen Prasath",
+    "jobTitle": "Creative Designer & Developer",
+    "description": "Naveen Prasath is a Creative Designer and Developer based in Coimbatore, Tamil Nadu, India.",
+    "image": "%BASE_URL%assets/me.jpg",
+    "email": "naveenprasath144@gmail.com",
+    "telephone": "+919994544211",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Coimbatore",
+      "addressRegion": "Tamil Nadu",
+      "addressCountry": "IN"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/naveen-prasath1425",
+      "https://github.com/Naveenkitty14"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <script>
+    // Restore clean SPA URLs when redirected from public/404.html (GitHub Pages support)
+    (function (l) {
+      if (l.search && l.search.slice(1, 3) === 'p=') {
+        var decoded = l.search
+          .slice(1)
+          .split('&')
+          .map(function (s) {
+            return s.replace(/~and~/g, '&');
+          });
+        var pathParam = decoded[0].slice(2);
+        try { pathParam = decodeURIComponent(pathParam); } catch (_) {}
+        var queryParam = decoded[1] && decoded[1].slice(0, 2) === 'q=' ? '?' + decoded[1].slice(2) : '';
+        var base = '%BASE_URL%'.replace(/\/+$/, '');
+        var normalized = pathParam.startsWith('/') ? pathParam : '/' + pathParam;
+        window.history.replaceState(null, '', base + normalized + queryParam + l.hash);
+      }
+    })(window.location);
+  </script>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
