@@ -2822,9 +2822,10 @@ body {
   position: sticky;
   top: 0;
   z-index: 800;
-  padding: 16px 0;
+  padding: 12px 0;
   background: rgba(11, 11, 12, 0.88);
   backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -2835,17 +2836,49 @@ body {
   gap: 16px;
 }
 
+.archive-nav-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.nav-initials {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #093E78 0%, #1056A3 100%);
+  border: 1px solid rgba(199, 245, 46, 0.38);
+  color: var(--accent-gold);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+.nav-brand-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
 .archive-nav-actions {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.nav-back-pill {
+.nav-back-pill,
+.btn-back-home {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 9px 16px;
+  gap: 8px;
+  padding: 8px 16px;
   border-radius: var(--radius-full);
   background: rgba(18, 22, 30, 0.9);
   border: 1px solid var(--border-subtle);
@@ -2853,21 +2886,40 @@ body {
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
+  transition: border-color var(--transition-fast), background var(--transition-fast), transform var(--transition-fast);
 }
 
-.nav-back-pill .btn-icon {
-  width: 14px;
-  height: 14px;
+.nav-back-pill:hover,
+.btn-back-home:hover {
+  border-color: rgba(199, 245, 46, 0.45);
+  background: rgba(9, 62, 120, 0.32);
+  transform: translateY(-1px);
+}
+
+.nav-back-pill .btn-icon,
+.btn-back-home .btn-icon {
+  width: 15px;
+  height: 15px;
   display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btn-back-home .btn-icon svg,
+.nav-back-pill .btn-icon svg {
+  width: 15px;
+  height: 15px;
 }
 
 .archive-hero-section {
-  padding: 54px 0 28px;
+  padding: 48px 0 28px;
 }
 
 .archive-hero-box {
   text-align: center;
-  max-width: 780px;
+  max-width: 920px;
   margin: 0 auto;
 }
 
@@ -2898,10 +2950,17 @@ body {
   position: relative;
   display: flex;
   align-items: center;
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
   background: rgba(18, 22, 30, 0.9);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-full);
   padding: 6px 18px;
+}
+
+.archive-filters {
+  justify-content: center;
 }
 
 .archive-search-icon {
@@ -4870,6 +4929,16 @@ body.modal-open {
 
   .archive-hero-section {
     padding: 36px 0 24px;
+  }
+
+  .nav-brand-name {
+    display: none;
+  }
+
+  .btn-back-home,
+  .nav-back-pill {
+    padding: 7px 12px;
+    font-size: 12px;
   }
 
   .archive-collab-card {
