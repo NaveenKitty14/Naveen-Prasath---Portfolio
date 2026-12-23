@@ -1,4 +1,5 @@
-import React, { memo } from 'react';
+import React, { memo, useState, useEffect } from 'react';
+import { withBaseUrl } from '../utils/cmsSync';
 
 function BrowserBar({ url }) {
   return (
@@ -12,7 +13,29 @@ function BrowserBar({ url }) {
 }
 
 export const ProjectVisual = memo(function ProjectVisual({ project }) {
+  const [imgFailed, setImgFailed] = useState(false);
+
+  useEffect(() => {
+    setImgFailed(false);
+  }, [project?.coverImage]);
+
   if (!project) return null;
+
+  if (project.coverImage && !imgFailed) {
+    return (
+      <div className="project-mockup-frame project-cover-frame">
+        <img
+          src={withBaseUrl(project.coverImage)}
+          alt={`${project.title} cover preview`}
+          className="project-cover-img"
+          loading="lazy"
+          decoding="async"
+          onError={() => setImgFailed(true)}
+        />
+        <div className="project-cover-vignette" aria-hidden="true" />
+      </div>
+    );
+  }
 
   if (project.id === 'root-and-rise') {
     return (

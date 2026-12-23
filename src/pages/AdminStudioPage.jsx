@@ -171,6 +171,8 @@ const TEMPLATES = {
     description: 'Short one-sentence project summary.',
     highlights: ['Key feature or deliverable.'],
     techStack: ['Figma', 'JavaScript'],
+    coverImage: '',
+    driveUrl: '',
     githubUrl: 'https://github.com/Naveenkitty14',
     featured: false
   },
@@ -899,6 +901,10 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
                       {renderInput('Display Category', `projects[${idx}].category`)}
                       {renderInput('Floating Tag Badge', `projects[${idx}].tag`)}
                       {renderInput('GitHub / Live URL', `projects[${idx}].githubUrl`)}
+                    </div>
+                    <div className="admin-grid-2">
+                      {renderInput('Cover Image Path / URL', `projects[${idx}].coverImage`, { placeholder: '/assets/designs/my-project.jpg' })}
+                      {renderInput('Design Files / Google Drive URL', `projects[${idx}].driveUrl`, { placeholder: 'https://drive.google.com/drive/folders/...' })}
                     </div>
                     <label className="admin-checkbox-row">
                       <input type="checkbox" checked={Boolean(proj.featured)} onChange={(e) => setField(`projects[${idx}].featured`, e.target.checked)} />

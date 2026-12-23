@@ -410,7 +410,9 @@
         "Alpine.js"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true
+      "featured": true,
+      "coverImage": "/assets/designs/root-and-rise.jpg",
+      "driveUrl": ""
     },
     {
       "id": "mymind-portfolio",
@@ -431,7 +433,9 @@
         "JavaScript"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true
+      "featured": true,
+      "coverImage": "/assets/designs/mymind-portfolio.jpg",
+      "driveUrl": ""
     },
     {
       "id": "nids",
@@ -452,7 +456,9 @@
         "Tkinter"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true
+      "featured": true,
+      "coverImage": "/assets/designs/nids.jpg",
+      "driveUrl": ""
     },
     {
       "id": "device-monitor",
@@ -473,7 +479,9 @@
         "JavaScript"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false
+      "featured": false,
+      "coverImage": "/assets/designs/device-monitor.jpg",
+      "driveUrl": ""
     },
     {
       "id": "siva-deepam",
@@ -493,7 +501,9 @@
         "InDesign"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false
+      "featured": false,
+      "coverImage": "/assets/designs/siva-deepam.jpg",
+      "driveUrl": ""
     },
     {
       "id": "kitty-taxi",
@@ -513,7 +523,9 @@
         "JavaScript"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false
+      "featured": false,
+      "coverImage": "/assets/designs/kitty-taxi.jpg",
+      "driveUrl": ""
     },
     {
       "id": "word-pix",
@@ -533,7 +545,9 @@
         "CSS3"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false
+      "featured": false,
+      "coverImage": "/assets/designs/word-pix.jpg",
+      "driveUrl": ""
     },
     {
       "id": "native-diary-app",
@@ -552,7 +566,9 @@
         "Figma"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false
+      "featured": false,
+      "coverImage": "/assets/designs/native-diary-app.jpg",
+      "driveUrl": ""
     }
   ],
   "skills": [

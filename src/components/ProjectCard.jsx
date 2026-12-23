@@ -53,16 +53,30 @@ export const ProjectCard = memo(function ProjectCard({ project, index, onOpenCas
             <span className="btn-icon"><Icon name="layers" /></span>
             <span>Case Study</span>
           </button>
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-project-cta"
-          >
-            <span className="btn-icon"><Icon name="github" /></span>
-            <span>Repository</span>
-            <span className="btn-icon"><Icon name="arrowUpRight" /></span>
-          </a>
+          <div className="project-footer-links">
+            {project.driveUrl && (
+              <a
+                href={project.driveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-drive-pill btn-drive-compact"
+                title="Open design files on Google Drive"
+              >
+                <span className="btn-icon"><Icon name="folder" /></span>
+                <span>Drive</span>
+              </a>
+            )}
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-project-cta"
+            >
+              <span className="btn-icon"><Icon name="github" /></span>
+              <span>Repository</span>
+              <span className="btn-icon"><Icon name="arrowUpRight" /></span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
