@@ -12,7 +12,7 @@ function BrowserBar({ url }) {
   );
 }
 
-export const ProjectVisual = memo(function ProjectVisual({ project }) {
+export const ProjectVisual = memo(function ProjectVisual({ project, eager = false }) {
   const [imgFailed, setImgFailed] = useState(false);
 
   useEffect(() => {
@@ -28,7 +28,7 @@ export const ProjectVisual = memo(function ProjectVisual({ project }) {
           src={withBaseUrl(project.coverImage)}
           alt={`${project.title} cover preview`}
           className="project-cover-img"
-          loading="lazy"
+          loading={eager ? 'eager' : 'lazy'}
           decoding="async"
           onError={() => setImgFailed(true)}
         />

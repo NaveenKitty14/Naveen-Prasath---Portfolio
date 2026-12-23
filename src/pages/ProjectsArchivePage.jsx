@@ -122,7 +122,7 @@ export default function ProjectsArchivePage() {
                     type="text"
                     id="projectSearchInput"
                     className="archive-search-input"
-                    placeholder="Search projects by title, tech stack (e.g. React, PyTorch, Figma)...  Press / to focus"
+                    placeholder="Search projects or tech stack (React, PyTorch, Figma)..."
                     autoComplete="off"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}

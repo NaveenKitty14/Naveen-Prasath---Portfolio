@@ -26,7 +26,7 @@ export const ProjectCard = memo(function ProjectCard({ project, index, onOpenCas
         tabIndex={0}
         aria-label={`View case study for ${project.title}`}
       >
-        <ProjectVisual project={project} />
+        <ProjectVisual project={project} eager={index < 6} />
         <span className="project-floating-number">{String(index + 1).padStart(2, '0')}</span>
         <span className="project-floating-category">{project.tag}</span>
       </div>
