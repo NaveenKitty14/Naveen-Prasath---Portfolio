@@ -1,5 +1,5 @@
 /* ==========================================================================
-   STANDALONE ADMIN STUDIO (Midnight Black #0B0B0C | Blue #093E78 | Lime #B8FF2C)
+   STANDALONE ADMIN STUDIO (Midnight Black #0B0B0C | Blue #093E78 | Lime #C7F52E)
    ========================================================================== */
 
 .admin-body {
@@ -165,7 +165,7 @@
 
 .admin-nav-btn.active {
   background: rgba(9, 62, 120, 0.52);
-  border-color: rgba(184, 255, 44, 0.45);
+  border-color: rgba(199, 245, 46, 0.45);
   color: var(--accent-gold);
   font-weight: 600;
 }
@@ -180,7 +180,7 @@
 }
 
 .admin-nav-btn.active .admin-nav-count {
-  background: rgba(184, 255, 44, 0.16);
+  background: rgba(199, 245, 46, 0.16);
   color: var(--accent-gold);
 }
 
