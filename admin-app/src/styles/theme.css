@@ -1,0 +1,47 @@
+/* ==========================================================================
+   NP ADMIN STUDIO — DESIGN TOKENS (Synced with Public Portfolio)
+   Midnight Black (#0B0B0C) | Blue (#093E78) | Lime Green (#C7F52E)
+   ========================================================================== */
+:root {
+  --bg-page: #0B0B0C;
+  --bg-canvas: #0E1015;
+  --bg-card: #12151C;
+  --bg-card-hover: #181D27;
+  --bg-dark: #093E78;
+  --bg-dark-soft: #1056A3;
+  --btn-bg: #C7F52E;
+  --btn-bg-hover: #D6FA5E;
+  --btn-text: #0B0B0C;
+
+  --border-card: #1D293B;
+  --border-subtle: #1D283A;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  --accent-gold: #C7F52E;
+
+  --font-main: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Butler', Georgia, serif;
+
+  --radius-full: 9999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: var(--font-main);
+  font-size: 14.5px;
+  color: var(--text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}

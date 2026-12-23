@@ -5,8 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "dev:admin": "npm --prefix admin-app run dev",
     "build": "vite build",
-    "preview": "vite preview"
+    "build:admin": "npm --prefix admin-app run build",
+    "build:all": "npm run build && npm --prefix admin-app run build",
+    "preview": "vite preview",
+    "preview:admin": "npm --prefix admin-app run preview"
   },
   "dependencies": {
     "react": "^18.3.1",
