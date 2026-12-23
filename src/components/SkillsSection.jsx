@@ -146,8 +146,13 @@ export const SkillsSection = memo(function SkillsSection() {
 
             <div className="constellation-center-hub hex-center-wrap" title={`${p.name} • Creative Ecosystem`}>
               <div className="hex-center-shape">
-                {constellation.center?.logoImage && (
+                {constellation.center?.logoImage ? (
                   <img src={constellation.center.logoImage} alt={`${p.name} logo`} className="hex-center-logo" />
+                ) : (
+                  <div className="hex-center-fallback" aria-hidden="true">
+                    <span className="hex-center-monogram">{p.initials || 'NP'}</span>
+                    <span className="hex-center-sub">CORE</span>
+                  </div>
                 )}
               </div>
               <div className="node-tooltip">
