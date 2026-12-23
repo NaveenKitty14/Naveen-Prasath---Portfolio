@@ -76,6 +76,7 @@ export const CaseStudyModal = memo(function CaseStudyModal() {
                 <span className="case-modal-index">
                   Project {String(index + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}
                 </span>
+                {project.period && <span className="case-modal-period">{project.period}</span>}
                 <span className="case-modal-tag">{project.tag}</span>
               </div>
               <h2 className="case-modal-title" id="caseModalTitle">{project.title}</h2>
@@ -100,16 +101,18 @@ export const CaseStudyModal = memo(function CaseStudyModal() {
               </div>
 
               <div className="case-modal-actions">
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-dark-pill"
-                >
-                  <span className="btn-icon"><Icon name="github" /></span>
-                  <span>Open Repository</span>
-                  <span className="btn-icon"><Icon name="arrowUpRight" /></span>
-                </a>
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-dark-pill"
+                  >
+                    <span className="btn-icon"><Icon name="github" /></span>
+                    <span>Open Repository</span>
+                    <span className="btn-icon"><Icon name="arrowUpRight" /></span>
+                  </a>
+                )}
                 {project.driveUrl && (
                   <a
                     href={project.driveUrl}

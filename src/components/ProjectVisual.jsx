@@ -37,6 +37,77 @@ export const ProjectVisual = memo(function ProjectVisual({ project, eager = fals
     );
   }
 
+  if (project.id === 'vp-clothing') {
+    return (
+      <div className="project-mockup-frame" style={{ background: 'linear-gradient(135deg, #0B0B0C 0%, #10243E 58%, #093E78 100%)' }}>
+        <BrowserBar url="vpclothing.brand" />
+        <div className="mockup-canvas-content generic-preview">
+          <div style={{ fontSize: 10, fontWeight: 700, color: '#C7F52E', letterSpacing: '0.16em', marginBottom: 6 }}>APPAREL · CREATIVE DIRECTION</div>
+          <div className="generic-project-title-art" style={{ letterSpacing: '0.12em' }}>VP CLOTHING</div>
+          <div style={{ display: 'flex', gap: 8, marginTop: 10 }}>
+            <span style={{ fontSize: 10, background: 'rgba(199, 245, 46, 0.14)', color: '#C7F52E', padding: '2px 9px', borderRadius: 9999 }}>Lookbook &apos;26</span>
+            <span style={{ fontSize: 10, background: 'rgba(9, 62, 120, 0.45)', color: '#CBD5E1', padding: '2px 9px', borderRadius: 9999 }}>Brand Identity</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (project.id === 'amazon-kdp') {
+    return (
+      <div className="project-mockup-frame" style={{ background: 'linear-gradient(135deg, #0B0B0C 0%, #0E1F38 62%, #093E78 100%)' }}>
+        <BrowserBar url="kdp.amazon.com" />
+        <div className="mockup-canvas-content generic-preview">
+          <div style={{ fontSize: 10, fontWeight: 700, color: '#C7F52E', letterSpacing: '0.14em', marginBottom: 6 }}>DIGITAL PUBLISHING</div>
+          <div className="generic-project-title-art">Amazon KDP</div>
+          <div style={{ fontSize: 10.5, color: 'rgba(248,250,252,0.72)', marginTop: 6 }}>eBook Cover · Formatting · Metadata</div>
+        </div>
+      </div>
+    );
+  }
+
+  if (project.id === 'inkwell') {
+    return (
+      <div className="project-mockup-frame" style={{ background: 'linear-gradient(135deg, #081326 0%, #093E78 65%, #0B0B0C 100%)' }}>
+        <BrowserBar url="inkwell.app" />
+        <div className="mockup-canvas-content generic-preview">
+          <div style={{ fontSize: 10, fontWeight: 700, color: '#C7F52E', letterSpacing: '0.14em', marginBottom: 6 }}>DIGITAL DIARY APP</div>
+          <div className="generic-project-title-art">Inkwell</div>
+          <div style={{ display: 'flex', gap: 8, marginTop: 10 }}>
+            <span style={{ fontSize: 10, background: 'rgba(199, 245, 46, 0.14)', color: '#C7F52E', padding: '2px 9px', borderRadius: 9999 }}>Focused Writing</span>
+            <span style={{ fontSize: 10, background: 'rgba(255,255,255,0.08)', color: '#E2E8F0', padding: '2px 9px', borderRadius: 9999 }}>v2 Concept</span>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  if (project.id === 'artinex') {
+    return (
+      <div className="project-mockup-frame" style={{ background: 'linear-gradient(135deg, #093E78 0%, #0C1A30 55%, #0B0B0C 100%)' }}>
+        <BrowserBar url="artinex.studio" />
+        <div className="mockup-canvas-content generic-preview">
+          <div style={{ fontSize: 10, fontWeight: 700, color: '#C7F52E', letterSpacing: '0.18em', marginBottom: 6 }}>CREATIVE AGENCY &amp; WEB</div>
+          <div className="generic-project-title-art" style={{ letterSpacing: '0.14em' }}>ARTINEX</div>
+          <div style={{ fontSize: 10.5, color: 'rgba(248,250,252,0.72)', marginTop: 6 }}>Brand System · Web Showcase</div>
+        </div>
+      </div>
+    );
+  }
+
+  if (project.id === 'craftiva') {
+    return (
+      <div className="project-mockup-frame" style={{ background: 'linear-gradient(135deg, #0B0B0C 0%, #102542 52%, #093E78 100%)' }}>
+        <BrowserBar url="craftiva.brand" />
+        <div className="mockup-canvas-content generic-preview">
+          <div style={{ fontSize: 10, fontWeight: 700, color: '#C7F52E', letterSpacing: '0.16em', marginBottom: 6 }}>TRADEMARK &amp; IDENTITY</div>
+          <div className="generic-project-title-art">Craftiva™</div>
+          <div style={{ fontSize: 10.5, color: 'rgba(248,250,252,0.72)', marginTop: 6 }}>Wordmark · Positioning · Guidelines</div>
+        </div>
+      </div>
+    );
+  }
+
   if (project.id === 'root-and-rise') {
     return (
       <div className="project-mockup-frame mockup-fashion">

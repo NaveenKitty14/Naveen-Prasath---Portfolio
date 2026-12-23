@@ -66,16 +66,18 @@ export const ProjectCard = memo(function ProjectCard({ project, index, onOpenCas
                 <span>Drive</span>
               </a>
             )}
-            <a
-              href={project.githubUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-project-cta"
-            >
-              <span className="btn-icon"><Icon name="github" /></span>
-              <span>Repository</span>
-              <span className="btn-icon"><Icon name="arrowUpRight" /></span>
-            </a>
+            {project.githubUrl && (
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-project-cta"
+              >
+                <span className="btn-icon"><Icon name="github" /></span>
+                <span>Repository</span>
+                <span className="btn-icon"><Icon name="arrowUpRight" /></span>
+              </a>
+            )}
           </div>
         </div>
       </div>

@@ -45,7 +45,7 @@ export const INITIAL_PORTFOLIO_DATA = {
     "heroMetrics": [
       {
         "icon": "building",
-        "value": "8+",
+        "value": "18+",
         "label": "Projects Complete"
       },
       {
@@ -62,7 +62,7 @@ export const INITIAL_PORTFOLIO_DATA = {
     "stats": [
       {
         "label": "Completed Projects",
-        "value": "8+",
+        "value": "18+",
         "sub": "Web, Mobile, AI & Design"
       },
       {
@@ -146,7 +146,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "company": "KRC Housing & Infrastructure",
       "monogram": "KR",
       "themeClass": "theme-krc",
-      "period": "2026 – Present",
+      "period": "Sep 2026 – Present",
       "location": "Coimbatore",
       "isCurrent": true,
       "type": "Real Estate & Marketing",
@@ -177,7 +177,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "company": "VP CLOTHING",
       "monogram": "VP",
       "themeClass": "theme-vp",
-      "period": "2026",
+      "period": "May 2026 – Aug 2026",
       "location": "Coimbatore",
       "type": "Fashion & Branding",
       "summary": "Directed seasonal apparel graphics, brand identity, packaging, and e-commerce visuals.",
@@ -201,7 +201,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "company": "Hii Medias",
       "monogram": "HM",
       "themeClass": "theme-hm",
-      "period": "2025 – 2026",
+      "period": "Oct 2025 – Jan 2026",
       "location": "Coimbatore",
       "type": "Media & Motion",
       "summary": "Delivered visual storytelling, video editing, and motion graphics for commercial campaigns.",
@@ -225,7 +225,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "company": "Bhogan Mediasoft",
       "monogram": "BM",
       "themeClass": "theme-bm",
-      "period": "2025",
+      "period": "Jan 2025 – Jun 2025",
       "location": "Coimbatore",
       "type": "Web & UI/UX",
       "summary": "Designed responsive web interfaces and digital branding across client websites.",
@@ -250,7 +250,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "company": "Bhogan Mediasoft",
       "monogram": "BM",
       "themeClass": "theme-intern",
-      "period": "2024",
+      "period": "Oct 2024 – Dec 2024",
       "location": "Coimbatore",
       "type": "Creative Internship",
       "summary": "Built production speed across agency social posts, banners, and print collateral.",
@@ -396,11 +396,111 @@ export const INITIAL_PORTFOLIO_DATA = {
   ],
   "projects": [
     {
+      "id": "krc-housing",
+      "title": "KRC Housing",
+      "category": "Real Estate Branding / Social Media",
+      "tag": "Branding · Campaigns",
+      "period": "Sep 2026 – Present",
+      "type": "design",
+      "featured": true,
+      "coverImage": "/assets/designs/krc-housing.jpg",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Brand visuals, property launch collateral, and multi-channel social media campaigns for KRC Housing & Infrastructure.",
+      "highlights": [
+        "Property launch brochures, site hoardings, and plot layout visuals",
+        "Lead-generation social calendars, reels, and digital ad creatives",
+        "Consistent real estate brand identity across print and digital"
+      ],
+      "techStack": [
+        "Photoshop",
+        "Illustrator",
+        "Figma",
+        "After Effects",
+        "Social Media"
+      ]
+    },
+    {
+      "id": "hii-medias",
+      "title": "Hii Medias",
+      "category": "Creative Agency / Digital Media",
+      "tag": "Agency · Motion & Ads",
+      "period": "Oct 2025 – Jan 2026",
+      "type": "design",
+      "featured": true,
+      "coverImage": "/assets/designs/hii-medias.jpg",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Creative direction, high-retention campaign visuals, and multi-brand motion graphics produced as Junior Creative Manager.",
+      "highlights": [
+        "Multi-client brand campaigns, posters, and performance ad sets",
+        "Short-form video editing, reels, and motion graphic templates",
+        "Creative workflow coordination from concept brief to delivery"
+      ],
+      "techStack": [
+        "Photoshop",
+        "Illustrator",
+        "After Effects",
+        "DaVinci Resolve",
+        "Figma"
+      ]
+    },
+    {
+      "id": "offline-robot-panda",
+      "title": "Offline Robot Panda – AI Robotics Concept",
+      "category": "AI / Edge Robotics Concept",
+      "tag": "AI · Robotics · Concept",
+      "period": "Nov 2026",
+      "type": "ai",
+      "featured": true,
+      "coverImage": "/assets/designs/offline-robot-panda.jpg",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Privacy-first offline AI companion robot concept designed for local voice interaction, expressive hardware UI, and ambient assistance without cloud dependency.",
+      "highlights": [
+        "Industrial concept design with expressive glass-visor emotion states",
+        "Offline-first architecture concept for local speech & edge inference",
+        "Companion UX principles focused on calm, human-friendly interaction"
+      ],
+      "techStack": [
+        "AI Concept",
+        "Edge Computing",
+        "UI/UX",
+        "Python",
+        "Industrial Design"
+      ]
+    },
+    {
+      "id": "vp-clothing",
+      "title": "VP CLOTHING",
+      "category": "Fashion Branding / Creative Management",
+      "tag": "Apparel · Identity",
+      "period": "May 2026 – Aug 2026",
+      "type": "design",
+      "featured": false,
+      "coverImage": "",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Apparel branding, seasonal lookbook creatives, packaging visuals, and digital campaign direction for VP CLOTHING.",
+      "highlights": [
+        "Garment tags, labels, packaging, and visual identity system",
+        "Product launch campaign banners and social showcase templates",
+        "Creative direction across studio shoots and promotional reels"
+      ],
+      "techStack": [
+        "Photoshop",
+        "Illustrator",
+        "InDesign",
+        "Canva",
+        "Brand Identity"
+      ]
+    },
+    {
       "id": "root-and-rise",
-      "title": "The Root & Rise",
-      "category": "Fashion E-Commerce / Brand",
-      "tag": "E-Commerce · Brand",
-      "type": "web",
+      "title": "ROOT & RISE – Amazon Brand Store Design",
+      "category": "Amazon Brand Store / E-Commerce",
+      "tag": "Amazon Store · Brand",
+      "type": "design",
       "description": "Apparel brand identity, product visuals, and responsive e-commerce storefront.",
       "highlights": [
         "Product catalog, cart drawer & wishlist flow",
@@ -415,9 +515,251 @@ export const INITIAL_PORTFOLIO_DATA = {
         "Alpine.js"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true,
+      "featured": false,
       "coverImage": "/assets/designs/root-and-rise.jpg",
-      "driveUrl": ""
+      "driveUrl": "",
+      "period": "May – Oct 2026"
+    },
+    {
+      "id": "voxlore",
+      "title": "VOXLORE – Digital Publishing Brand",
+      "category": "Digital Publishing / Brand Identity",
+      "tag": "Publishing · Editorial",
+      "period": "Aug – Sep 2026",
+      "type": "design",
+      "featured": false,
+      "coverImage": "/assets/designs/voxlore.jpg",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Visual identity, editorial layout language, and digital content templates for the VOXLORE digital publishing brand.",
+      "highlights": [
+        "Editorial typography system and cohesive cover art framework",
+        "Brand identity kit tailored for digital reading & social storytelling",
+        "Reusable promotional templates for releases and author highlights"
+      ],
+      "techStack": [
+        "Figma",
+        "InDesign",
+        "Illustrator",
+        "Photoshop",
+        "Typography"
+      ]
+    },
+    {
+      "id": "amazon-kdp",
+      "title": "Amazon KDP – eBook Publishing",
+      "category": "eBook Publishing / Cover Design",
+      "tag": "KDP · eBook Design",
+      "period": "Nov 2026",
+      "type": "design",
+      "featured": false,
+      "coverImage": "",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "End-to-end eBook cover design, interior layout formatting, and publishing assets prepared for Amazon Kindle Direct Publishing.",
+      "highlights": [
+        "Print-ready & Kindle thumbnail-optimized cover art design",
+        "Clean interior typography formatting for digital & paperback editions",
+        "Storefront A+ graphics and listing presentation visuals"
+      ],
+      "techStack": [
+        "InDesign",
+        "Photoshop",
+        "Illustrator",
+        "Typography",
+        "Amazon KDP"
+      ]
+    },
+    {
+      "id": "inkwell",
+      "title": "Inkwell – Digital Diary Application",
+      "category": "Mobile App / Product Design",
+      "tag": "Digital Diary · UI/UX",
+      "period": "Feb 2026",
+      "type": "mobile",
+      "featured": false,
+      "coverImage": "",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Second-generation digital diary application centered on structured daily entries, serene typography, and distraction-free personal reflection.",
+      "highlights": [
+        "Refined writing flow with clean entry organization and mood tagging",
+        "Minimal dark-mode-first visual system built for calm daily journaling",
+        "Thoughtful mobile ergonomics and offline-friendly UX architecture"
+      ],
+      "techStack": [
+        "React Native",
+        "Figma",
+        "UI/UX",
+        "JavaScript",
+        "Mobile Design"
+      ]
+    },
+    {
+      "id": "native-diary-app",
+      "title": "Native Diary Application",
+      "category": "Mobile Application",
+      "tag": "React Native · Mobile",
+      "type": "mobile",
+      "description": "Minimalist offline-first mobile journaling app with mood tracking.",
+      "highlights": [
+        "Gesture-friendly writing & mood tracker",
+        "Offline-first local journal storage"
+      ],
+      "techStack": [
+        "React Native",
+        "JavaScript",
+        "Figma"
+      ],
+      "githubUrl": "https://github.com/Naveenkitty14",
+      "featured": false,
+      "coverImage": "/assets/designs/native-diary-app.jpg",
+      "driveUrl": "",
+      "period": "Jan 2026"
+    },
+    {
+      "id": "word-pix",
+      "title": "Word-Pix Application",
+      "category": "Creative Tech",
+      "tag": "Canvas · Typography",
+      "type": "design",
+      "description": "Interactive web canvas blending generative typography and image manipulation.",
+      "highlights": [
+        "Kinetic type layouts & generative visuals",
+        "Interactive HTML5 Canvas controls"
+      ],
+      "techStack": [
+        "JavaScript",
+        "Canvas API",
+        "HTML5",
+        "CSS3"
+      ],
+      "githubUrl": "https://github.com/Naveenkitty14",
+      "featured": false,
+      "coverImage": "/assets/designs/word-pix.jpg",
+      "driveUrl": "",
+      "period": "Dec 2025"
+    },
+    {
+      "id": "siva-deepam",
+      "title": "Siva Deepam Transport – Digital Project",
+      "category": "Business Web / Branding",
+      "tag": "Corporate · Logistics",
+      "type": "design",
+      "description": "Corporate identity, fleet graphics, and service site for regional logistics.",
+      "highlights": [
+        "Brand system, fleet graphics & marketing kit",
+        "Structured logistics overview & quote flow"
+      ],
+      "techStack": [
+        "Figma",
+        "Illustrator",
+        "Photoshop",
+        "InDesign"
+      ],
+      "githubUrl": "https://github.com/Naveenkitty14",
+      "featured": false,
+      "coverImage": "/assets/designs/siva-deepam.jpg",
+      "driveUrl": "",
+      "period": "May – Jun 2026"
+    },
+    {
+      "id": "kitty-taxi",
+      "title": "Kitty Taxi – Digital Project",
+      "category": "Branding / Web App",
+      "tag": "Transit · UI/UX",
+      "type": "web",
+      "description": "Transit brand identity and mobile-first web booking flow with fare estimates.",
+      "highlights": [
+        "Logo identity, vehicle wraps & UI kit",
+        "Responsive vehicle booking interface"
+      ],
+      "techStack": [
+        "Figma",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "githubUrl": "https://github.com/Naveenkitty14",
+      "featured": false,
+      "coverImage": "/assets/designs/kitty-taxi.jpg",
+      "driveUrl": "",
+      "period": "May – Jun 2026"
+    },
+    {
+      "id": "artinex",
+      "title": "ARTINEX – Creative Agency & Website",
+      "category": "Creative Agency / Web Design",
+      "tag": "Agency · Website",
+      "period": "May 2026",
+      "type": "web",
+      "featured": false,
+      "coverImage": "",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Agency brand identity and responsive showcase website built for ARTINEX to highlight creative direction, design, and digital solutions.",
+      "highlights": [
+        "Complete agency brand identity and editorial web layout",
+        "Service presentation flow optimized for client inquiries",
+        "Responsive multi-device UI crafted with strong visual hierarchy"
+      ],
+      "techStack": [
+        "Figma",
+        "React",
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "craftiva",
+      "title": "Craftiva – Trademark & Brand Development",
+      "category": "Brand Development / Trademark",
+      "tag": "Trademark · Brand",
+      "period": "Sep 2026",
+      "type": "design",
+      "featured": false,
+      "coverImage": "",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Original brand naming, trademark-ready wordmark creation, and foundational visual identity documentation for Craftiva.",
+      "highlights": [
+        "Distinctive wordmark and monochrome lockups prepared for trademark filing",
+        "Brand positioning sheet, color system, and typography pairing",
+        "Scalable identity assets across digital and print applications"
+      ],
+      "techStack": [
+        "Illustrator",
+        "Figma",
+        "Brand Strategy",
+        "Typography",
+        "Identity Design"
+      ]
+    },
+    {
+      "id": "bhogan-mediasoft",
+      "title": "Bhogan Mediasoft",
+      "category": "Web & Graphic Design / Agency",
+      "tag": "Web · Graphic Design",
+      "period": "Oct 2024 – Jun 2025",
+      "type": "design",
+      "featured": false,
+      "coverImage": "/assets/designs/bhogan-mediasoft.jpg",
+      "driveUrl": "",
+      "githubUrl": "",
+      "description": "Web UI designs, client marketing creatives, and responsive digital assets delivered across internship and Graphic Web Designer roles.",
+      "highlights": [
+        "Designed responsive client website layouts and brand creatives",
+        "Built digital banners, social media graphics, and print collateral",
+        "Progressed from Graphic Designer Intern to Graphic Web Designer"
+      ],
+      "techStack": [
+        "Photoshop",
+        "Illustrator",
+        "Figma",
+        "HTML5",
+        "CSS3"
+      ]
     },
     {
       "id": "mymind-portfolio",
@@ -438,9 +780,10 @@ export const INITIAL_PORTFOLIO_DATA = {
         "JavaScript"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true,
+      "featured": false,
       "coverImage": "/assets/designs/mymind-portfolio.jpg",
-      "driveUrl": ""
+      "driveUrl": "",
+      "period": "2025"
     },
     {
       "id": "nids",
@@ -461,9 +804,10 @@ export const INITIAL_PORTFOLIO_DATA = {
         "Tkinter"
       ],
       "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": true,
+      "featured": false,
       "coverImage": "/assets/designs/nids.jpg",
-      "driveUrl": ""
+      "driveUrl": "",
+      "period": "2025"
     },
     {
       "id": "device-monitor",
@@ -486,94 +830,8 @@ export const INITIAL_PORTFOLIO_DATA = {
       "githubUrl": "https://github.com/Naveenkitty14",
       "featured": false,
       "coverImage": "/assets/designs/device-monitor.jpg",
-      "driveUrl": ""
-    },
-    {
-      "id": "siva-deepam",
-      "title": "Siva Deepam Transport",
-      "category": "Business Web / Branding",
-      "tag": "Corporate · Logistics",
-      "type": "design",
-      "description": "Corporate identity, fleet graphics, and service site for regional logistics.",
-      "highlights": [
-        "Brand system, fleet graphics & marketing kit",
-        "Structured logistics overview & quote flow"
-      ],
-      "techStack": [
-        "Figma",
-        "Illustrator",
-        "Photoshop",
-        "InDesign"
-      ],
-      "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false,
-      "coverImage": "/assets/designs/siva-deepam.jpg",
-      "driveUrl": ""
-    },
-    {
-      "id": "kitty-taxi",
-      "title": "Kitty Taxi",
-      "category": "Branding / Web App",
-      "tag": "Transit · UI/UX",
-      "type": "web",
-      "description": "Transit brand identity and mobile-first web booking flow with fare estimates.",
-      "highlights": [
-        "Logo identity, vehicle wraps & UI kit",
-        "Responsive vehicle booking interface"
-      ],
-      "techStack": [
-        "Figma",
-        "HTML5",
-        "CSS3",
-        "JavaScript"
-      ],
-      "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false,
-      "coverImage": "/assets/designs/kitty-taxi.jpg",
-      "driveUrl": ""
-    },
-    {
-      "id": "word-pix",
-      "title": "Word-Pix",
-      "category": "Creative Tech",
-      "tag": "Canvas · Typography",
-      "type": "design",
-      "description": "Interactive web canvas blending generative typography and image manipulation.",
-      "highlights": [
-        "Kinetic type layouts & generative visuals",
-        "Interactive HTML5 Canvas controls"
-      ],
-      "techStack": [
-        "JavaScript",
-        "Canvas API",
-        "HTML5",
-        "CSS3"
-      ],
-      "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false,
-      "coverImage": "/assets/designs/word-pix.jpg",
-      "driveUrl": ""
-    },
-    {
-      "id": "native-diary-app",
-      "title": "Native Diary App",
-      "category": "Mobile Application",
-      "tag": "React Native · Mobile",
-      "type": "mobile",
-      "description": "Minimalist offline-first mobile journaling app with mood tracking.",
-      "highlights": [
-        "Gesture-friendly writing & mood tracker",
-        "Offline-first local journal storage"
-      ],
-      "techStack": [
-        "React Native",
-        "JavaScript",
-        "Figma"
-      ],
-      "githubUrl": "https://github.com/Naveenkitty14",
-      "featured": false,
-      "coverImage": "/assets/designs/native-diary-app.jpg",
-      "driveUrl": ""
+      "driveUrl": "",
+      "period": "2025"
     }
   ],
   "skills": [

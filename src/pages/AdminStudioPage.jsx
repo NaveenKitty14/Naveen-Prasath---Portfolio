@@ -167,6 +167,7 @@ const TEMPLATES = {
     title: 'New Project',
     category: 'Web / Design',
     tag: 'UI/UX · Web',
+    period: '2026',
     type: 'web',
     description: 'Short one-sentence project summary.',
     highlights: ['Key feature or deliverable.'],
@@ -900,9 +901,10 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
                     <div className="admin-grid-3">
                       {renderInput('Display Category', `projects[${idx}].category`)}
                       {renderInput('Floating Tag Badge', `projects[${idx}].tag`)}
-                      {renderInput('GitHub / Live URL', `projects[${idx}].githubUrl`)}
+                      {renderInput('Timeline / Period', `projects[${idx}].period`, { placeholder: 'May – Oct 2026' })}
                     </div>
-                    <div className="admin-grid-2">
+                    <div className="admin-grid-3">
+                      {renderInput('GitHub / Live URL (optional)', `projects[${idx}].githubUrl`, { placeholder: 'Leave empty to hide button' })}
                       {renderInput('Cover Image Path / URL', `projects[${idx}].coverImage`, { placeholder: '/assets/designs/my-project.jpg' })}
                       {renderInput('Design Files / Google Drive URL', `projects[${idx}].driveUrl`, { placeholder: 'https://drive.google.com/drive/folders/...' })}
                     </div>

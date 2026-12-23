@@ -5,7 +5,7 @@
 *Personal portfolio showcasing brand identity, UI/UX design, video editing, full-stack web development, and applied AI.*
 
 [![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-C7F52E?style=for-the-badge&labelColor=093E78&logoColor=0B0B0C)](https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/)
-[![Projects Archive](https://img.shields.io/badge/Projects%20Archive-Explore%208%20Projects-093E78?style=for-the-badge&labelColor=0B0B0C)](https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/projects)
+[![Projects Archive](https://img.shields.io/badge/Projects%20Archive-Explore%2018%20Projects-093E78?style=for-the-badge&labelColor=0B0B0C)](https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/projects)
 
 ![Midnight Black](https://img.shields.io/badge/Midnight%20Black-%230B0B0C-0B0B0C?style=flat-square)
 ![Blue](https://img.shields.io/badge/Blue-%23093E78-093E78?style=flat-square)
@@ -60,7 +60,7 @@ Selected branding, 3D WebGL, and AI cybersecurity case studies with custom edito
 ---
 
 ### Projects Archive (`/projects`)
-Searchable, filterable showcase of all **8 projects** (`Web & Full-Stack`, `UI/UX & Branding`, `AI & Machine Learning`, `Mobile Apps`).
+Searchable, filterable showcase of all **18 projects** (`Web & Full-Stack`, `UI/UX & Branding`, `AI & Machine Learning`, `Mobile Apps`).
 
 ![Projects Archive Page](docs/previews/archive.jpg)
 
@@ -82,10 +82,14 @@ Live Coimbatore IST availability indicator, one-click Copy/WhatsApp/Gmail action
 
 ## Featured Project Covers
 
+| | | |
+| :---: | :---: | :---: |
+| ![KRC Housing](public/assets/designs/krc-housing.jpg)<br>**1. KRC Housing** | ![Hii Medias](public/assets/designs/hii-medias.jpg)<br>**2. Hii Medias** | ![Offline Robot Panda](public/assets/designs/offline-robot-panda.jpg)<br>**3. Offline Robot Panda** |
+
 | | | | |
 | :---: | :---: | :---: | :---: |
-| ![The Root & Rise](public/assets/designs/root-and-rise.jpg)<br>**The Root & Rise** | ![MyMind Portfolio](public/assets/designs/mymind-portfolio.jpg)<br>**MyMind Portfolio** | ![NIDS](public/assets/designs/nids.jpg)<br>**Network Intrusion Detection** | ![Device Monitor](public/assets/designs/device-monitor.jpg)<br>**Device Monitor** |
-| ![Siva Deepam Transport](public/assets/designs/siva-deepam.jpg)<br>**Siva Deepam Transport** | ![Kitty Taxi](public/assets/designs/kitty-taxi.jpg)<br>**Kitty Taxi** | ![Word-Pix](public/assets/designs/word-pix.jpg)<br>**Word-Pix** | ![Native Diary App](public/assets/designs/native-diary-app.jpg)<br>**Native Diary App** |
+| ![ROOT & RISE](public/assets/designs/root-and-rise.jpg)<br>**ROOT & RISE** | ![VOXLORE](public/assets/designs/voxlore.jpg)<br>**VOXLORE** | ![Bhogan Mediasoft](public/assets/designs/bhogan-mediasoft.jpg)<br>**Bhogan Mediasoft** | ![Siva Deepam Transport](public/assets/designs/siva-deepam.jpg)<br>**Siva Deepam Transport** |
+| ![Kitty Taxi](public/assets/designs/kitty-taxi.jpg)<br>**Kitty Taxi** | ![Word-Pix](public/assets/designs/word-pix.jpg)<br>**Word-Pix** | ![Native Diary App](public/assets/designs/native-diary-app.jpg)<br>**Native Diary App** | ![NIDS](public/assets/designs/nids.jpg)<br>**Network Intrusion Detection** |
 
 ---
 
