@@ -1,55 +1,106 @@
-# Naveen Prasath — Portfolio & Projects Archive (React 18 + Vite)
+<div align="center">
 
-A modern, high-performance React 18 + Vite portfolio application preserving the `#0B0B0C` Midnight Black / `#093E78` Blue / `#C7F52E` Lime Green design system, code-split routes, interactive case study modals, and a built-in Split Admin Studio.
+# Naveen Prasath — Creative Designer & Developer
 
-## Directory Structure
+*Personal portfolio showcasing brand identity, UI/UX design, video editing, full-stack web development, and applied AI.*
 
-```text
-portfolio/
-├── index.html                    # Vite SPA entry (SEO, Open Graph, JSON-LD, online Butler & Poppins fonts)
-├── package.json                  # React 18, React Router v6, Vite 6 scripts & dependencies
-├── vite.config.js                # Vendor & route code-splitting + configurable base path
-├── vercel.json                   # Vercel SPA rewrite configuration
-├── netlify.toml                  # Netlify build & SPA rewrite configuration
-├── .github/workflows/deploy.yml  # GitHub Pages build & deploy workflow
-├── public/
-│   ├── .nojekyll                 # Disables Jekyll processing on GitHub Pages
-│   ├── 404.html                  # GitHub Pages SPA path redirect fallback
-│   ├── _redirects                # Netlify SPA rewrite fallback
-│   ├── data.json                 # Published portfolio JSON snapshot
-│   ├── robots.txt
-│   └── assets/
-│       ├── favicon.svg           # Browser tab icon
-│       └── me.jpg                # Optimized studio portrait image
-├── src/
-│   ├── main.jsx                  # ReactDOM root mount
-│   ├── App.jsx                   # BrowserRouter, lazy-loaded routes & lazy modals
-│   ├── context/
-│   │   └── PortfolioContext.jsx  # Central portfolio state, localStorage/cloud sync, modals & toasts
-│   ├── data/
-│   │   ├── portfolioData.js      # Initial content layer (personal, skills, 8 projects, journey)
-│   │   └── cmsConfig.js          # Cloud CMS publish & contact delivery configuration
-│   ├── utils/
-│   │   ├── cmsSync.js            # Remote JSON / Firebase / Supabase / GitHub publish helpers
-│   │   └── icons.jsx             # Memoized UI & Tech stack SVG icon components
-│   ├── components/               # Section & modal React components
-│   ├── pages/
-│   │   ├── PortfolioPage.jsx     # Main portfolio view (`/`)
-│   │   ├── ProjectsArchivePage.jsx # Full archive with live search & filters (`/projects`)
-│   │   └── AdminStudioPage.jsx   # PIN-protected CMS Studio (`/admin`, PIN `1425`)
-│   └── styles/
-│       ├── style.css             # Core Midnight Black / Blue / Lime Green design system
-│       └── admin.css             # Admin Studio stylesheet
-```
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-C7F52E?style=for-the-badge&labelColor=093E78&logoColor=0B0B0C)](https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/)
+[![Projects Archive](https://img.shields.io/badge/Projects%20Archive-Explore%208%20Projects-093E78?style=for-the-badge&labelColor=0B0B0C)](https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/projects)
 
-## Deployment Compatibility
+![Midnight Black](https://img.shields.io/badge/Midnight%20Black-%230B0B0C-0B0B0C?style=flat-square)
+![Blue](https://img.shields.io/badge/Blue-%23093E78-093E78?style=flat-square)
+![Lime Green](https://img.shields.io/badge/Lime%20Green-%23C7F52E-C7F52E?style=flat-square&logoColor=0B0B0C)
 
-- **Vercel** — Preconfigured via `vercel.json` SPA rewrites (output directory: `dist`).
-- **Netlify** — Preconfigured via `netlify.toml` and `public/_redirects` (build: `npm run build`, publish: `dist`).
-- **GitHub Pages** — Preconfigured via `.github/workflows/deploy.yml`, `public/.nojekyll`, and `public/404.html`. Supports both root sites (`user.github.io` / custom domains) and project subpaths (`VITE_BASE_PATH=/repo-name/`).
+</div>
 
-## Available Scripts
+---
 
-- `npm run dev` — Start the Vite development server with HMR.
-- `npm run build` — Build optimized production assets into `dist/`.
-- `npm run preview` — Preview the production `dist/` build locally.
+## Live Preview Sections
+
+### Hero & Navigation
+Editorial landing view with availability badge, role overview, social shortcuts, floating discipline tags, sticky icon pill navigation, and one-click CV preview.
+
+![Hero Section](docs/previews/hero.jpg)
+
+---
+
+### About Me
+Introduction combining creative design and engineering background with quick experience counters (`Projects Completed`, `Happy Clients`, `Years of Experience`) and resume download.
+
+![About Section](docs/previews/about.jpg)
+
+---
+
+### Technologies & Creative Ecosystem
+Interactive honeycomb constellation with **25 tools** across UI/UX, Video & 3D Motion, Web/Mobile/Backend, and AI/ML — click any node to inspect its role and linked projects.
+
+![Skills Constellation](docs/previews/skills-constellation.jpg)
+
+---
+
+### Core Competencies & Skills Directory
+Filterable 6-category directory (`46 skills`) opening detailed capability modals for each discipline.
+
+![Skills Directory](docs/previews/skills-directory.jpg)
+
+---
+
+### My Journey (Experience · Education · Club Service)
+Interactive master-detail timeline covering work history, academic background (with bilingual proficiency meters), and leadership roles with related work previews.
+
+![My Journey Section](docs/previews/journey.jpg)
+
+---
+
+### Featured Projects
+Selected branding, 3D WebGL, and AI cybersecurity case studies with custom editorial covers, tech stack badges, interactive Case Study modal, and Google Drive design-file support.
+
+![Featured Projects Section](docs/previews/projects.jpg)
+
+---
+
+### Projects Archive (`/projects`)
+Searchable, filterable showcase of all **8 projects** (`Web & Full-Stack`, `UI/UX & Branding`, `AI & Machine Learning`, `Mobile Apps`).
+
+![Projects Archive Page](docs/previews/archive.jpg)
+
+---
+
+### Services I Offer
+Four interactive service cards that smoothly jump to Contact and pre-fill a tailored project inquiry.
+
+![Services Section](docs/previews/services.jpg)
+
+---
+
+### Contact & Quick Jump Footer
+Live Coimbatore IST availability indicator, one-click Copy/WhatsApp/Gmail actions, inline-validated contact form, and `Ctrl + K` Quick Jump command palette.
+
+![Contact Section](docs/previews/contact.jpg)
+
+---
+
+## Featured Project Covers
+
+| | | | |
+| :---: | :---: | :---: | :---: |
+| ![The Root & Rise](public/assets/designs/root-and-rise.jpg)<br>**The Root & Rise** | ![MyMind Portfolio](public/assets/designs/mymind-portfolio.jpg)<br>**MyMind Portfolio** | ![NIDS](public/assets/designs/nids.jpg)<br>**Network Intrusion Detection** | ![Device Monitor](public/assets/designs/device-monitor.jpg)<br>**Device Monitor** |
+| ![Siva Deepam Transport](public/assets/designs/siva-deepam.jpg)<br>**Siva Deepam Transport** | ![Kitty Taxi](public/assets/designs/kitty-taxi.jpg)<br>**Kitty Taxi** | ![Word-Pix](public/assets/designs/word-pix.jpg)<br>**Word-Pix** | ![Native Diary App](public/assets/designs/native-diary-app.jpg)<br>**Native Diary App** |
+
+---
+
+## Highlights & Stack
+
+- **Design System:** Midnight Black (`#0B0B0C`) → Blue (`#093E78`) gradient with Lime Green (`#C7F52E`) accents, **Butler** display serif & **Poppins** UI typography
+- **Frontend:** React 18 · Vite 6 · React Router v6 · Modern ES6+ & CSS3
+- **Interactive Features:** Case Study modal, printable CV preview, `Ctrl + K` Quick Jump palette, live constellation inspector, master-detail journey timeline, and Google Drive design-file links
+- **Crawler & AI Policy:** Standard SEO enabled with `robots.txt`, `llms.txt`, `noai/noimageai`, and W3C TDM reservation
+
+---
+
+<div align="center">
+
+**Naveen Prasath** · Coimbatore, Tamil Nadu, India
+[LinkedIn](https://www.linkedin.com/in/naveen-prasath1425) · [GitHub](https://github.com/Naveenkitty14) · [Email](mailto:naveenprasath144@gmail.com)
+
+</div>
