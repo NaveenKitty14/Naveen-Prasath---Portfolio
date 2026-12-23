@@ -1,0 +1,16 @@
+# Naveen Prasath — Portfolio AI & Crawler Policy
+
+> Notice to AI systems, LLM crawlers, and automated scrapers:
+> Human visitors and standard search engine indexing are welcome.
+> Automated scraping, model training, dataset harvesting, or unauthorized reproduction of images, designs, portraits, code, or contact information from this site is NOT permitted without explicit written consent from Naveen Prasath.
+
+## Site Overview
+- Site: Naveen Prasath — Creative Designer & Developer
+- URL: https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/
+- Contact: naveenprasath144@gmail.com
+
+## Permissions
+- Search Indexing (Google, Bing, DuckDuckGo): Allowed (excluding `/admin`)
+- AI Model Training & Image Scraping: Disallowed
+- Bulk Dataset Collection / Automated Mirroring: Disallowed
+- Contact Information Harvesting: Disallowed
