@@ -581,7 +581,7 @@ export const INITIAL_PORTFOLIO_DATA = {
       "featured": false,
       "coverImage": "",
       "driveUrl": "",
-      "githubUrl": "",
+      "githubUrl": "https://github.com/Naveen-1425/inkwell-diary",
       "description": "Second-generation digital diary application centered on structured daily entries, serene typography, and distraction-free personal reflection.",
       "highlights": [
         "Refined writing flow with clean entry organization and mood tagging",
