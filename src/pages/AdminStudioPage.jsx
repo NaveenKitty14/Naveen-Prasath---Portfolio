@@ -81,9 +81,15 @@ function serializeCmsConfigModule(cfgObj) {
     jsonUrl: cfgObj.jsonUrl || `${import.meta.env.BASE_URL}data.json`
   };
   return (
-    '/**\n * Public Portfolio CMS Sync Configuration\n */\nexport const DEFAULT_CMS_CONFIG = ' +
-    JSON.stringify(publicCfg, null, 2) +
-    ';\n'
+    '/**\n * Public Portfolio CMS Sync Configuration\n */\nexport const DEFAULT_CMS_CONFIG = {\n' +
+    `  provider: ${JSON.stringify(publicCfg.provider)},\n` +
+    `  firebaseDbUrl: ${JSON.stringify(publicCfg.firebaseDbUrl)},\n` +
+    `  supabaseUrl: ${JSON.stringify(publicCfg.supabaseUrl)},\n` +
+    `  supabaseAnonKey: ${JSON.stringify(publicCfg.supabaseAnonKey)},\n` +
+    `  supabaseTable: ${JSON.stringify(publicCfg.supabaseTable)},\n` +
+    `  supabaseRowId: ${JSON.stringify(publicCfg.supabaseRowId)},\n` +
+    `  jsonUrl: ${cfgObj.jsonUrl && !cfgObj.jsonUrl.endsWith('/data.json') ? JSON.stringify(cfgObj.jsonUrl) : '`${import.meta.env.BASE_URL}data.json`'}\n` +
+    '};\n'
   );
 }
 
@@ -174,7 +180,7 @@ const TEMPLATES = {
     techStack: ['Figma', 'JavaScript'],
     coverImage: '',
     driveUrl: '',
-    githubUrl: 'https://github.com/Naveenkitty14',
+    githubUrl: '',
     featured: false
   },
   services: { title: 'New Service', desc: 'Service description.', icon: 'spark', colorTheme: 'blue' },
@@ -299,8 +305,8 @@ export default function AdminStudioPage() {
   };
 
   const handlePublishGitHub = async () => {
-    const owner = (secrets.ghOwner || '').trim();
-    const repo = (secrets.ghRepo || '').trim();
+    const owner = (secrets.ghOwner || 'NaveenKitty14').trim();
+    const repo = (secrets.ghRepo || 'Naveen-Prasath---Portfolio').trim();
     const branch = (secrets.ghBranch || 'main').trim() || 'main';
     const token = (secrets.ghToken || '').trim();
     if (!owner || !repo || !token) {
@@ -637,6 +643,7 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
             <button type="button" className="admin-btn admin-btn-primary" id="btnSaveLocal" onClick={handleSaveLocal}>Save Local</button>
             <button type="button" className="admin-btn admin-btn-blue" onClick={() => setActiveTab('publish')}>Publish / Cloud</button>
             <Link to="/" className="admin-btn">View Site</Link>
+            <Link to="/projects" className="admin-btn">Projects</Link>
             <button type="button" className="admin-btn admin-btn-danger admin-mobile-lock-btn" id="btnLockAdminMobile" onClick={handleLock}>Lock</button>
           </div>
         </header>
@@ -1134,11 +1141,11 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
                 <div className="admin-grid-3">
                   <div className="admin-field">
                     <label className="admin-label">GitHub Owner / Username</label>
-                    <input type="text" className="admin-input" value={secrets.ghOwner || 'Naveenkitty14'} onChange={(e) => updateSecret('ghOwner', e.target.value)} />
+                    <input type="text" className="admin-input" value={secrets.ghOwner ?? 'NaveenKitty14'} onChange={(e) => updateSecret('ghOwner', e.target.value)} />
                   </div>
                   <div className="admin-field">
                     <label className="admin-label">Repository Name</label>
-                    <input type="text" className="admin-input" placeholder="portfolio" value={secrets.ghRepo || ''} onChange={(e) => updateSecret('ghRepo', e.target.value)} />
+                    <input type="text" className="admin-input" placeholder="Naveen-Prasath---Portfolio" value={secrets.ghRepo ?? 'Naveen-Prasath---Portfolio'} onChange={(e) => updateSecret('ghRepo', e.target.value)} />
                   </div>
                   <div className="admin-field">
                     <label className="admin-label">Branch</label>
