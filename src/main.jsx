@@ -13,10 +13,13 @@ window.addEventListener('vite:preloadError', (event) => {
   }
 });
 
-// Clear the one-shot reload guard after the app boots successfully
+// Clear the one-shot reload guard after the app boots successfully & register PWA service worker
 window.addEventListener('load', () => {
   sessionStorage.removeItem('np_preload_reload_done');
   sessionStorage.removeItem('np_chunk_reload_done');
+  if ('serviceWorker' in navigator && import.meta.env.PROD) {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
+  }
 });
 
 createRoot(document.getElementById('root')).render(

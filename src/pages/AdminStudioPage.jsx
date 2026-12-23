@@ -216,18 +216,52 @@ export default function AdminStudioPage() {
   const [rawJsonDraft, setRawJsonDraft] = useState(() => JSON.stringify(data, null, 2));
   const [curPin, setCurPin] = useState('');
   const [newPin, setNewPin] = useState('');
+  const [installPrompt, setInstallPrompt] = useState(null);
 
   useEffect(() => {
-    document.title = 'Admin Studio — Naveen Prasath Portfolio CMS';
+    document.title = 'NP Admin Studio — Mobile Portfolio CMS';
     document.body.classList.add('admin-body');
-    let robots = document.querySelector('meta[name="robots"]');
-    const prevContent = robots?.getAttribute('content');
+
+    const robots = document.querySelector('meta[name="robots"]');
+    const prevRobots = robots?.getAttribute('content');
     if (robots) robots.setAttribute('content', 'noindex, nofollow');
+
+    // Switch PWA manifest & touch icon so "Add to Home Screen" installs a separate NP Admin app
+    const base = import.meta.env.BASE_URL;
+    const manifestEl = document.querySelector('link[rel="manifest"]');
+    const prevManifest = manifestEl?.getAttribute('href');
+    if (manifestEl) manifestEl.setAttribute('href', `${base}admin-manifest.json`);
+
+    const appleIcon = document.querySelector('link[rel="apple-touch-icon"]');
+    const prevAppleIcon = appleIcon?.getAttribute('href');
+    if (appleIcon) appleIcon.setAttribute('href', `${base}assets/admin-icon-192.png`);
+
+    const appleTitle = document.querySelector('meta[name="apple-mobile-web-app-title"]');
+    const prevAppleTitle = appleTitle?.getAttribute('content');
+    if (appleTitle) appleTitle.setAttribute('content', 'NP Admin');
+
+    const onBeforeInstall = (e) => {
+      e.preventDefault();
+      setInstallPrompt(e);
+    };
+    window.addEventListener('beforeinstallprompt', onBeforeInstall);
+
     return () => {
       document.body.classList.remove('admin-body');
-      if (robots && prevContent) robots.setAttribute('content', prevContent);
+      if (robots && prevRobots) robots.setAttribute('content', prevRobots);
+      if (manifestEl && prevManifest) manifestEl.setAttribute('href', prevManifest);
+      if (appleIcon && prevAppleIcon) appleIcon.setAttribute('href', prevAppleIcon);
+      if (appleTitle && prevAppleTitle) appleTitle.setAttribute('content', prevAppleTitle);
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall);
     };
   }, []);
+
+  const handleInstallApp = async () => {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    const res = await installPrompt.userChoice.catch(() => ({ outcome: 'dismissed' }));
+    if (res.outcome === 'accepted') setInstallPrompt(null);
+  };
 
   useEffect(() => {
     if (activeTab === 'json') {
@@ -640,6 +674,11 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
           </div>
 
           <div className="admin-topbar-actions">
+            {installPrompt && (
+              <button type="button" className="admin-btn admin-btn-primary" onClick={handleInstallApp}>
+                Install Admin App
+              </button>
+            )}
             <button type="button" className="admin-btn admin-btn-primary" id="btnSaveLocal" onClick={handleSaveLocal}>Save Local</button>
             <button type="button" className="admin-btn admin-btn-blue" onClick={() => setActiveTab('publish')}>Publish / Cloud</button>
             <Link to="/" className="admin-btn">View Site</Link>
@@ -1072,6 +1111,25 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
 
           {activeTab === 'publish' && (
             <>
+              <div className="admin-section-card" style={{ borderColor: 'rgba(199, 245, 46, 0.35)' }}>
+                <div className="admin-card-head">
+                  <div>
+                    <h2 className="admin-card-title">Update from Your Phone · 100% Free Setup</h2>
+                    <p className="admin-card-sub">Edit anytime, anywhere — no laptop or paid hosting required.</p>
+                  </div>
+                  {installPrompt && (
+                    <button type="button" className="admin-btn admin-btn-sm admin-btn-primary" onClick={handleInstallApp}>
+                      Install NP Admin App
+                    </button>
+                  )}
+                </div>
+                <ol className="admin-steps-list">
+                  <li><strong>Install on phone:</strong> Open <code>/admin</code> in Chrome (Android) → menu <strong>⋮ → Add to Home screen / Install app</strong> (or Safari on iPhone → <strong>Share → Add to Home Screen</strong>). It saves as its own <strong>NP Admin</strong> icon separate from your public portfolio.</li>
+                  <li><strong>One-time free GitHub key:</strong> Create a free Fine-Grained Token on GitHub (<strong>Settings → Developer settings → Tokens → Fine-grained tokens</strong>) with <strong>Contents: Read &amp; Write</strong> permission on <strong>Naveen-Prasath---Portfolio</strong>, then paste it into <strong>Mode 2</strong> below.</li>
+                  <li><strong>Publish live in 1 tap:</strong> Edit any project, Drive link, text, or date on your phone and tap <strong>Publish Live</strong> — GitHub Pages automatically rebuilds your live site in ~40 seconds!</li>
+                </ol>
+              </div>
+
               {publishStatus && (
                 <div className="admin-section-card" style={{ borderColor: 'var(--accent-gold)', background: 'rgba(9, 62, 120, 0.22)' }}>
                   <strong style={{ color: 'var(--accent-gold)', display: 'block', marginBottom: 4 }}>Publish Status</strong>
@@ -1330,6 +1388,24 @@ create policy "Auth write portfolio" on portfolio_cms for all using (auth.role()
           )}
         </main>
       </div>
+
+      {isDirty && (
+        <div className="admin-mobile-savebar" role="region" aria-label="Quick save actions">
+          <button type="button" className="admin-btn admin-btn-primary" onClick={handleSaveLocal}>
+            Save Draft
+          </button>
+          <button
+            type="button"
+            className="admin-btn admin-btn-blue"
+            onClick={() => {
+              if ((secrets.ghToken || '').trim()) handlePublishGitHub();
+              else setActiveTab('publish');
+            }}
+          >
+            {(secrets.ghToken || '').trim() ? 'Publish Live' : 'Setup Publish'}
+          </button>
+        </div>
+      )}
 
       {toastMsg && <div className="admin-toast show">{toastMsg}</div>}
     </div>
