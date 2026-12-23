@@ -79,7 +79,7 @@ body {
   font-family: var(--font-main);
   font-size: 14.5px;
   background-color: #0B0B0C;
-  background-image: linear-gradient(135deg, #0B0B0C 0%, #093E78 100%);
+  background-image: linear-gradient(90deg, #093E78 0%, #0B0B0C 100%);
   background-attachment: fixed;
   color: var(--text-primary);
   line-height: 1.6;
@@ -136,14 +136,14 @@ body {
   transition: transform 0.08s linear;
 }
 
-/* --- Midnight Black (#0B0B0C) → Blue (#093E78) Ambient Gradient --- */
+/* --- Blue (#093E78) Left → Midnight Black (#0B0B0C) Right Gradient --- */
 .bg-ambient {
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
-  background: linear-gradient(135deg, #0B0B0C 0%, #093E78 100%);
+  background: linear-gradient(90deg, #093E78 0%, #0B0B0C 100%);
 }
 
 .ambient-glow-mesh {
