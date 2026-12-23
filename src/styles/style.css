@@ -545,9 +545,7 @@ body {
   }
 
   .talk-pill-btn {
-    padding: 8px 14px;
-    gap: 7px;
-    font-size: 12px;
+    display: none;
   }
 
   .talk-arrow-circle {
@@ -1181,7 +1179,24 @@ body {
   }
 
   .hero-showcase-section {
-    padding: 82px 0 0;
+    padding: 66px 0 0;
+  }
+
+  .hero-availability-pill {
+    font-size: 9.5px;
+    letter-spacing: 0.08em;
+    padding: 6px 12px;
+    gap: 6px;
+    white-space: nowrap;
+    max-width: 100%;
+    margin-bottom: 2px;
+  }
+
+  .hero-availability-pill .avail-bolt-icon,
+  .hero-availability-pill .avail-bolt-icon svg {
+    width: 11px;
+    height: 11px;
+    flex-shrink: 0;
   }
 
   .hero-editorial-shell {
