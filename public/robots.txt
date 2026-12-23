@@ -3,6 +3,8 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
+Sitemap: https://naveenkitty14.github.io/Naveen-Prasath---Portfolio/sitemap.xml
+
 # Opt out of AI training & automated scraping crawlers
 User-agent: GPTBot
 Disallow: /
