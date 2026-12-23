@@ -27,7 +27,8 @@ export const HeroSection = memo(function HeroSection() {
                 <span className="avail-bolt-icon"><Icon name="bolt" /></span>
                 <span>AVAILABLE FOR WORLDWIDE PROJECTS</span>
               </div>
-              <div className="hero-eyebrow">HELLO, I&apos;M</div>
+              <div className="hero-body-content">
+                <div className="hero-eyebrow">HELLO, I&apos;M</div>
               <h1 className="hero-main-name">
                 {firstWord} <span className="hero-accent-word">{restName}</span>
               </h1>
@@ -75,6 +76,7 @@ export const HeroSection = memo(function HeroSection() {
                     <Icon name="email" />
                   </a>
                 </div>
+              </div>
               </div>
             </div>
 

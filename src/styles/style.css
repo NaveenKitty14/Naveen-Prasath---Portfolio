@@ -1125,15 +1125,48 @@ body {
   }
 
   .hero-split-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
   }
 
   .hero-editorial-content {
-    padding: 0 0 12px;
+    display: contents;
+  }
+
+  .hero-availability-pill {
+    order: 1;
+    margin-bottom: 4px;
   }
 
   .hero-portrait-stage.hero-ribbon-stage {
+    order: 2;
+    justify-content: center;
+    margin-bottom: 6px;
+  }
+
+  .hero-body-content {
+    order: 3;
+    width: 100%;
+    text-align: center;
+    padding: 0 0 18px;
+  }
+
+  .hero-role-divider {
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-bio-stack {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-cta-social-row,
+  .hero-cta-pills,
+  .hero-social-circles {
     justify-content: center;
   }
 
@@ -1155,9 +1188,9 @@ body {
     padding: 0 16px;
   }
 
-  .hero-editorial-content {
+  .hero-body-content {
     text-align: center;
-    padding: 0 0 8px;
+    padding: 0 0 12px;
   }
 
   .hero-main-name {
